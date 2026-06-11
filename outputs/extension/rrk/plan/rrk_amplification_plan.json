@@ -1,0 +1,248 @@
+{
+  "phase": "rrk_amplification_planner",
+  "targets": [
+    1e-06,
+    1e-07,
+    1e-08,
+    1e-09,
+    1e-10
+  ],
+  "fractions": [
+    0.0,
+    0.1,
+    0.3,
+    0.6,
+    0.9
+  ],
+  "plans": [
+    {
+      "p_target": 1e-06,
+      "m_star": 784.8981633974482,
+      "oracle_calls_star": 1570.7963267948965,
+      "naive_MC_required_histories_R=0.5": 3999996.0,
+      "naive_MC_required_histories_R=0.2": 24999975.0,
+      "naive_MC_required_histories_R=0.1": 99999900.0,
+      "suggestions": [
+        {
+          "fraction_of_m_star": 0.0,
+          "suggested_power_float": 0.0,
+          "suggested_power": 0,
+          "oracle_calls_suggested": 1,
+          "expected_success_probability": 1e-06
+        },
+        {
+          "fraction_of_m_star": 0.1,
+          "suggested_power_float": 78.48981633974483,
+          "suggested_power": 78,
+          "oracle_calls_suggested": 157,
+          "expected_success_probability": 0.024447148114237923
+        },
+        {
+          "fraction_of_m_star": 0.3,
+          "suggested_power_float": 235.46944901923445,
+          "suggested_power": 235,
+          "oracle_calls_suggested": 471,
+          "expected_success_probability": 0.20591419832012536
+        },
+        {
+          "fraction_of_m_star": 0.6,
+          "suggested_power_float": 470.9388980384689,
+          "suggested_power": 471,
+          "oracle_calls_suggested": 943,
+          "expected_success_probability": 0.6550052076967039
+        },
+        {
+          "fraction_of_m_star": 0.9,
+          "suggested_power_float": 706.4083470577034,
+          "suggested_power": 706,
+          "oracle_calls_suggested": 1413,
+          "expected_success_probability": 0.9753063721459068
+        }
+      ]
+    },
+    {
+      "p_target": 1e-07,
+      "m_star": 2483.1470664490253,
+      "oracle_calls_star": 4967.2941328980505,
+      "naive_MC_required_histories_R=0.5": 39999996.00000001,
+      "naive_MC_required_histories_R=0.2": 249999975.0,
+      "naive_MC_required_histories_R=0.1": 999999900.0,
+      "suggestions": [
+        {
+          "fraction_of_m_star": 0.0,
+          "suggested_power_float": 0.0,
+          "suggested_power": 0,
+          "oracle_calls_suggested": 1,
+          "expected_success_probability": 1.0000000000000001e-07
+        },
+        {
+          "fraction_of_m_star": 0.1,
+          "suggested_power_float": 248.31470664490254,
+          "suggested_power": 248,
+          "oracle_calls_suggested": 497,
+          "expected_success_probability": 0.024498191292231984
+        },
+        {
+          "fraction_of_m_star": 0.3,
+          "suggested_power_float": 744.9441199347076,
+          "suggested_power": 745,
+          "oracle_calls_suggested": 1491,
+          "expected_success_probability": 0.20631509448326782
+        },
+        {
+          "fraction_of_m_star": 0.6,
+          "suggested_power_float": 1489.8882398694152,
+          "suggested_power": 1490,
+          "oracle_calls_suggested": 2981,
+          "expected_success_probability": 0.6546960241253786
+        },
+        {
+          "fraction_of_m_star": 0.9,
+          "suggested_power_float": 2234.832359804123,
+          "suggested_power": 2235,
+          "oracle_calls_suggested": 4471,
+          "expected_success_probability": 0.9755707828957582
+        }
+      ]
+    },
+    {
+      "p_target": 1e-08,
+      "m_star": 7853.481633974482,
+      "oracle_calls_star": 15707.963267948964,
+      "naive_MC_required_histories_R=0.5": 399999996.0,
+      "naive_MC_required_histories_R=0.2": 2499999974.9999995,
+      "naive_MC_required_histories_R=0.1": 9999999899.999998,
+      "suggestions": [
+        {
+          "fraction_of_m_star": 0.0,
+          "suggested_power_float": 0.0,
+          "suggested_power": 0,
+          "oracle_calls_suggested": 1,
+          "expected_success_probability": 1e-08
+        },
+        {
+          "fraction_of_m_star": 0.1,
+          "suggested_power_float": 785.3481633974483,
+          "suggested_power": 785,
+          "oracle_calls_suggested": 1571,
+          "expected_success_probability": 0.024478036176034768
+        },
+        {
+          "fraction_of_m_star": 0.3,
+          "suggested_power_float": 2356.0444901923447,
+          "suggested_power": 2356,
+          "oracle_calls_suggested": 4713,
+          "expected_success_probability": 0.20615680920891455
+        },
+        {
+          "fraction_of_m_star": 0.6,
+          "suggested_power_float": 4712.088980384689,
+          "suggested_power": 4712,
+          "oracle_calls_suggested": 9425,
+          "expected_success_probability": 0.6545296157147623
+        },
+        {
+          "fraction_of_m_star": 0.9,
+          "suggested_power_float": 7068.133470577034,
+          "suggested_power": 7068,
+          "oracle_calls_suggested": 14137,
+          "expected_success_probability": 0.975523099845328
+        }
+      ]
+    },
+    {
+      "p_target": 1e-09,
+      "m_star": 24835.97066449025,
+      "oracle_calls_star": 49672.9413289805,
+      "naive_MC_required_histories_R=0.5": 3999999996.0,
+      "naive_MC_required_histories_R=0.2": 24999999974.999992,
+      "naive_MC_required_histories_R=0.1": 99999999899.99997,
+      "suggestions": [
+        {
+          "fraction_of_m_star": 0.0,
+          "suggested_power_float": 0.0,
+          "suggested_power": 0,
+          "oracle_calls_suggested": 1,
+          "expected_success_probability": 1e-09
+        },
+        {
+          "fraction_of_m_star": 0.1,
+          "suggested_power_float": 2483.597066449025,
+          "suggested_power": 2484,
+          "oracle_calls_suggested": 4969,
+          "expected_success_probability": 0.024488414319364774
+        },
+        {
+          "fraction_of_m_star": 0.3,
+          "suggested_power_float": 7450.791199347075,
+          "suggested_power": 7451,
+          "oracle_calls_suggested": 14903,
+          "expected_success_probability": 0.20613596665210757
+        },
+        {
+          "fraction_of_m_star": 0.6,
+          "suggested_power_float": 14901.58239869415,
+          "suggested_power": 14902,
+          "oracle_calls_suggested": 29805,
+          "expected_success_probability": 0.654545645642883
+        },
+        {
+          "fraction_of_m_star": 0.9,
+          "suggested_power_float": 22352.373598041228,
+          "suggested_power": 22352,
+          "oracle_calls_suggested": 44705,
+          "expected_success_probability": 0.9755219334378517
+        }
+      ]
+    },
+    {
+      "p_target": 1e-10,
+      "m_star": 78539.31633974482,
+      "oracle_calls_star": 157079.63267948964,
+      "naive_MC_required_histories_R=0.5": 39999999996.0,
+      "naive_MC_required_histories_R=0.2": 249999999974.99994,
+      "naive_MC_required_histories_R=0.1": 999999999899.9998,
+      "suggestions": [
+        {
+          "fraction_of_m_star": 0.0,
+          "suggested_power_float": 0.0,
+          "suggested_power": 0,
+          "oracle_calls_suggested": 1,
+          "expected_success_probability": 1.0000000000000002e-10
+        },
+        {
+          "fraction_of_m_star": 0.1,
+          "suggested_power_float": 7853.931633974483,
+          "suggested_power": 7854,
+          "oracle_calls_suggested": 15709,
+          "expected_success_probability": 0.024474945633676755
+        },
+        {
+          "fraction_of_m_star": 0.3,
+          "suggested_power_float": 23561.794901923447,
+          "suggested_power": 23562,
+          "oracle_calls_suggested": 47125,
+          "expected_success_probability": 0.20611635560811312
+        },
+        {
+          "fraction_of_m_star": 0.6,
+          "suggested_power_float": 47123.589803846895,
+          "suggested_power": 47124,
+          "oracle_calls_suggested": 94249,
+          "expected_success_probability": 0.6545201037769407
+        },
+        {
+          "fraction_of_m_star": 0.9,
+          "suggested_power_float": 70685.38470577034,
+          "suggested_power": 70685,
+          "oracle_calls_suggested": 141371,
+          "expected_success_probability": 0.9755261895168171
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "No quantum circuits are built or run by this planner.",
+    "m_star is the approximate first Grover maximum for a Bernoulli target probability."
+  ]
+}

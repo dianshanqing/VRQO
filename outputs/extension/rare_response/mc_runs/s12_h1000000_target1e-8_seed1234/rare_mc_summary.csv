@@ -1,0 +1,2 @@
+phase,steps,histories,seed,eta,p_target,p_detect_reach_for_eta,feasible,p_detect_reach_hat,p_rare_analog_hat,p_rare_weighted_hat,se_detect_reach,se_rare_analog,se_rare_weighted,detect_reach_count,analog_rare_count,naive_MC_required_histories_R=0.5,naive_MC_required_histories_R=0.2,naive_MC_required_histories_R=0.1,reason
+rare_response_mc,12,1000000,1234,2.3007398791895893e-08,1e-08,0.43464278993253214,True,0.433885,0.0,9.98256522482175e-09,0.0004956095305530353,0.0,1.1402686114497995e-11,433885,0,400698605.0162435,2504366281.3515215,10017465125.406086,ok

@@ -1,0 +1,2 @@
+fit_status,p_mle,ci_low,ci_high,confidence,exact_p,exact_in_confidence_interval,relative_deviation_vs_exact,negative_log_likelihood,fit_warning,num_local_minima,num_alias_candidates,powers_used,total_shots,total_oracle_calls,p_min,p_max,grid_type,grid_points_evaluated,method
+ok,9.915182909072573e-11,9.674529568500947e-11,1.0148224447197504e-10,0.95,1e-10,True,-0.008481709092742745,2694.521646065302,multi_peak_likelihood,1,5,"0,10000,25000,50000,75000",10000,640010000,0.0,1e-09,log_p,100003,log_p_grid_profile_likelihood

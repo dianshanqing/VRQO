@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "VRQO"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Yu
+  - family-names: Cao
+    given-names: Qinjian
+  - family-names: Pan
+    given-names: Qingquan
+abstract: "Open-source implementation and reproduction package for reversible quantum-oracle workflows for multi-terminal particle transport."
+license: MIT
+repository-code: "https://github.com/dianshanqing/VRQO"
+date-released: 2026-06-11

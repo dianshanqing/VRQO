@@ -1,0 +1,76 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test/cache files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyright/
+.cache/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local logs
+*.log
+*.out
+*.err
+
+# Temporary files
+*.tmp
+*.bak
+*.temp
+*_temp.*
+*_backup.*
+*_old.*
+
+# Local profiles and compiled circuit caches
+*.prof
+*.profile
+*.qpy
+
+# Local packaging artifacts
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# Sharded and scratch intermediates; merged summaries are retained separately.
+outputs/**/shards/
+
+# Rare-response/RRK extension transient outputs
+extension_release/
+outputs/extension/rrk/advantage_boundary/figures/
+outputs/extension/rare_response/boundary_reference/*.png
+outputs/extension/rare_response/archived_validation/figures/
+outputs/**/likelihood_profile.csv
+outputs/extension/scratch/
+outputs/extension/scratch/rare_response_iqae_smoke/
+outputs/extension/scratch/rare_response_mlae_smoke/
+outputs/extension/scratch/rrk_smoke/
+outputs/extension/rare_response/mc_runs/short*/
+outputs/extension/rare_response/mps_postprocess/short*/

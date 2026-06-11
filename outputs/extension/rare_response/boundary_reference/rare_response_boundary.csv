@@ -1,0 +1,6 @@
+steps,p_detect_reach,p_target,eta,feasible,naive_MC_required_histories_R=0.5,naive_MC_required_histories_R=0.2,naive_MC_required_histories_R=0.1,weighted_MC_histories,weighted_MC_SE,future_AE_oracle_queries,source_csv
+12,0.43464278993253214,1e-06,2.300739879189589e-06,True,3999996.0,24999974.999999996,99999899.99999999,5000,1.6113032622811134e-08,,outputs\rare_response\rare_response_targets_s12.csv
+12,0.43464278993253214,1e-07,2.3007398791895891e-07,True,39999996.00000001,249999975.0,999999900.0,,,,outputs\rare_response\rare_response_targets_s12.csv
+12,0.43464278993253214,1e-08,2.3007398791895893e-08,True,399999996.0,2499999974.9999995,9999999899.999998,,,,outputs\rare_response\rare_response_targets_s12.csv
+12,0.43464278993253214,1e-09,2.300739879189589e-09,True,3999999996.0,24999999974.999992,99999999899.99997,,,,outputs\rare_response\rare_response_targets_s12.csv
+12,0.43464278993253214,1e-10,2.3007398791895893e-10,True,39999999996.0,249999999974.99994,999999999899.9998,,,,outputs\rare_response\rare_response_targets_s12.csv

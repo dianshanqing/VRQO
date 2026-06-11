@@ -1,0 +1,13 @@
+{
+  "phase": "paper_extension_tables",
+  "rows": {
+    "table_full3d_rare_response_validation": 10,
+    "table_weighted_mc_rare_response": 10,
+    "table_rrk_ae_advantage_boundary": 5
+  },
+  "notes": [
+    "Full-3D table uses highest archived bond per step/target.",
+    "RRK analytic sampler rows are cross-checks, not quantum-circuit main evidence.",
+    "RRK planner rows fill missing ideal-boundary targets without creating AE fit fields."
+  ]
+}
