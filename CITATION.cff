@@ -13,3 +13,5 @@ abstract: "Open-source implementation and reproduction package for reversible qu
 license: MIT
 repository-code: "https://github.com/dianshanqing/VRQO"
 date-released: 2026-06-11
+version: "1.0.0"
+doi: "10.5281/zenodo.20643949"
