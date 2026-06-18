@@ -187,7 +187,7 @@ Important retained paths include:
 For software citation, use:
 
 ```text
-Yu Wang, Qinjian Cao, Qingquan Pan. VRQO: open-source implementation and reproduction package. DOI: <insert DOI after release>.
+Yu Wang, Qinjian Cao, Qingquan Pan. VRQO: open-source implementation and reproduction package. DOI: 10.5281/zenodo.20643949.
 ```
 
 BibTeX and CFF metadata are provided in `CITATION.cff`. Manuscript citation details should be updated after publication.
